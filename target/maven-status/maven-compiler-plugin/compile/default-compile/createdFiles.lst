@@ -1,0 +1,13 @@
+META-INF/CompilerHints
+jpountz/BitUnpacker$IntReader.class
+jpountz/jmh_generated/BitUnpackerBenchmark_jmhType_B3.class
+jpountz/jmh_generated/BitUnpackerBenchmark_baselineScalar_jmhTest.class
+jpountz/BitUnpackerBaseline.class
+jpountz/jmh_generated/BitUnpackerBenchmark_jmhType.class
+jpountz/jmh_generated/BitUnpackerBenchmark_jmhType_B1.class
+META-INF/BenchmarkList
+jpountz/jmh_generated/BitUnpackerBenchmark_optimizedWithFastPath_jmhTest.class
+jpountz/BitUnpackerBaseline$IntReader.class
+jpountz/BitUnpacker.class
+jpountz/jmh_generated/BitUnpackerBenchmark_jmhType_B2.class
+jpountz/BitUnpackerBenchmark.class
